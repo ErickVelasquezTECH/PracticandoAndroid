@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">PracticandoAndroid</string>
+    <string name="title_activity_ejercicio_row_colum">EjercicioRowColum</string>
+    <string name="title_activity_texview">Texview</string>
+</resources>
