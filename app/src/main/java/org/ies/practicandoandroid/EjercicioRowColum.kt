@@ -31,9 +31,7 @@ class EjercicioRowColum : ComponentActivity() {
         enableEdgeToEdge()
         setContent {
             PracticandoAndroidTheme {
-                Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
-                    ColumRowExercise()
-                }
+                ColumRowExercise();
             }
         }
     }

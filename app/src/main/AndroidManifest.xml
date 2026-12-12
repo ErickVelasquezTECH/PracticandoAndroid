@@ -35,6 +35,12 @@
             android:label="@string/title_activity_texview"
             android:theme="@style/Theme.PracticandoAndroid"
             android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".HolaMundoColores"
+            android:exported="false"
+            android:label="@string/title_activity_hola_mundo_colores"
+            android:theme="@style/Theme.PracticandoAndroid"
+            android:windowSoftInputMode="adjustResize" />
     </application>
 
 </manifest>
