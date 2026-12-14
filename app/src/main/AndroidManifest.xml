@@ -65,6 +65,24 @@
             android:label="@string/title_activity_actividad_texfield"
             android:theme="@style/Theme.PracticandoAndroid"
             android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".CalculadoraBasica"
+            android:exported="false"
+            android:label="@string/title_activity_calculadora_basica"
+            android:theme="@style/Theme.PracticandoAndroid"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".SumadorActiviy"
+            android:exported="false"
+            android:label="@string/title_activity_sumador_activiy"
+            android:theme="@style/Theme.PracticandoAndroid"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".EstadoBasico"
+            android:exported="false"
+            android:label="@string/title_activity_estado_basico"
+            android:theme="@style/Theme.PracticandoAndroid"
+            android:windowSoftInputMode="adjustResize" />
     </application>
 
 </manifest>

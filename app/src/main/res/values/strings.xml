@@ -7,4 +7,7 @@
     <string name="title_activity_main2">MainActivity2</string>
     <string name="title_activity_main3">MainActivity3</string>
     <string name="title_activity_actividad_texfield">ActividadTexfield</string>
+    <string name="title_activity_calculadora_basica">CalculadoraBasica</string>
+    <string name="title_activity_sumador_activiy">SumadorActiviy</string>
+    <string name="title_activity_estado_basico">EstadoBasico</string>
 </resources>
