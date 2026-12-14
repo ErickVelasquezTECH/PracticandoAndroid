@@ -3,4 +3,8 @@
     <string name="title_activity_ejercicio_row_colum">EjercicioRowColum</string>
     <string name="title_activity_texview">Texview</string>
     <string name="title_activity_hola_mundo_colores">HolaMundoColores</string>
+    <string name="title_activity_login_component">LoginComponent</string>
+    <string name="title_activity_main2">MainActivity2</string>
+    <string name="title_activity_main3">MainActivity3</string>
+    <string name="title_activity_actividad_texfield">ActividadTexfield</string>
 </resources>
