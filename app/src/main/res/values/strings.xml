@@ -10,4 +10,6 @@
     <string name="title_activity_calculadora_basica">CalculadoraBasica</string>
     <string name="title_activity_sumador_activiy">SumadorActiviy</string>
     <string name="title_activity_estado_basico">EstadoBasico</string>
+    <string name="title_activity_calculadora2_numeros">Calculadora2Numeros</string>
+    <string name="title_activity_calculadorade_dos_numeros">CalculadoradeDosNumeros</string>
 </resources>

@@ -83,6 +83,18 @@
             android:label="@string/title_activity_estado_basico"
             android:theme="@style/Theme.PracticandoAndroid"
             android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".Calculadora2Numeros"
+            android:exported="false"
+            android:label="@string/title_activity_calculadora2_numeros"
+            android:theme="@style/Theme.PracticandoAndroid"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".CalculadoradeDosNumeros"
+            android:exported="false"
+            android:label="@string/title_activity_calculadorade_dos_numeros"
+            android:theme="@style/Theme.PracticandoAndroid"
+            android:windowSoftInputMode="adjustResize" />
     </application>
 
 </manifest>
